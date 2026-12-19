@@ -1,0 +1,10 @@
+repository = "ch55secake/vela"
+
+[artifacts]
+github_digests = true
+
+[artifacts.files]
+apple = "Vela-arm64.zip"
+intel = "Vela-x86_64.zip"
+apple_digest = "Vela-arm64.zip.sha256"
+intel_digest = "Vela-x86_64.zip.sha256"
